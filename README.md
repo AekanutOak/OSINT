@@ -153,7 +153,7 @@ The first stage of the Cyber Kill Chain is “Reconnaissance." This stage involv
 | [Social Seacher](https://www.social-searcher.com/) | Seach exposed PII |
 | [Whats My Name](https://whatsmyname.app/) | Seach social account |
 | [Predicta](https://predictasearch.com/) | Seach social account |
-| [User Search](https://www.usersearch.org/) | Search social account |
+| [UserSearch](https://usersearch.com/) | Username, email and phone research with integrated premium OSINT data; some username checks need no account, while full access requires an account and premium data is paid. |
 | [People Search Engine](https://webmii.com/) | Seach exposed PII, news, and social account |
 | [Social Geo Lens](https://www.osintcombine.com/free-osint-tools/social-geo-lens) | Conduct geo-searching on social media platforms |
 | [Who post what? Facebook](https://whopostedwhat.com/) | Search Facebook Post |
